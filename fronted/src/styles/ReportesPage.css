@@ -1,0 +1,45 @@
+/* src/styles/ReportesPage.css */
+.reportes-container h1 {
+  color: var(--primary-color, #485f73);
+  margin-bottom: 20px;
+}
+
+.reportes-tabs {
+  margin-top: 20px;
+}
+
+.react-tabs__tab-list {
+  border-bottom: 1px solid #aaa;
+  margin: 0 0 10px;
+  padding: 0;
+}
+
+.react-tabs__tab {
+  display: inline-block;
+  border: 1px solid transparent;
+  border-bottom: none;
+  bottom: -1px;
+  position: relative;
+  list-style: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  background-color: #e0e0e0;
+  border-radius: 5px 5px 0 0;
+  margin-right: 5px;
+}
+
+.react-tabs__tab--selected {
+  background: white;
+  border-color: #aaa;
+  color: black;
+  cursor: default;
+}
+
+.react-tabs__tab-panel {
+  display: none;
+  padding: 10px 5px;
+}
+
+.react-tabs__tab-panel--selected {
+  display: block;
+}

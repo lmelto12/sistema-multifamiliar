@@ -1,0 +1,54 @@
+/* src/styles/ReporteIngresos.css */
+.reports-container h2 {
+  color: var(--primary-color, #485f73);
+  margin-bottom: 15px;
+}
+
+.filters-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters-form div {
+  display: flex;
+  flex-direction: column;
+}
+
+.filters-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.filters-form input,
+.filters-form select {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.total-ingresos {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #28a745; /* success */
+}
+
+.reporte-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.reporte-table th,
+.reporte-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.reporte-table th {
+  background-color: #485f73; /* primary */
+  color: white;
+}

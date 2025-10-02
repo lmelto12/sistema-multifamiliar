@@ -1,0 +1,95 @@
+/* src/styles/PagosList.css */
+.pagos-container h1 {
+  color: var(--primary-color, #485f73);
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin: 5px;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background-color: #498c86; /* secondary */
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #788da2; /* neutral */
+  color: white;
+}
+
+.btn-danger {
+  background-color: #dc3545; /* danger */
+  color: white;
+}
+
+.btn-sm {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.filters-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters-form div {
+  display: flex;
+  flex-direction: column;
+}
+
+.filters-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.filters-form input,
+.filters-form select {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.pagos-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.pagos-table th,
+.pagos-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.pagos-table th {
+  background-color: #485f73; /* primary */
+  color: white;
+}
+
+.status-badge {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.status-badge.pagado {
+  background-color: #28a745; /* success */
+  color: white;
+}
+
+.status-badge.pendiente {
+  background-color: #ffc107; /* warning */
+  color: black;
+}

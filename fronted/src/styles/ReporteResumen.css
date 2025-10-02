@@ -1,0 +1,60 @@
+/* src/styles/ReporteResumen.css */
+.reports-container h2 {
+  color: var(--primary-color, #485f73);
+  margin-bottom: 15px;
+}
+
+.filters-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters-form div {
+  display: flex;
+  flex-direction: column;
+}
+
+.filters-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.filters-form input {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.resumen-data {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+}
+
+.resumen-data p {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+.ingreso-amount {
+  color: #28a745; /* success */
+  font-weight: bold;
+}
+
+.egreso-amount {
+  color: #dc3545; /* danger */
+  font-weight: bold;
+}
+
+.balance-amount.positive {
+  color: #28a745; /* success */
+  font-weight: bold;
+}
+
+.balance-amount.negative {
+  color: #dc3545; /* danger */
+  font-weight: bold;
+}

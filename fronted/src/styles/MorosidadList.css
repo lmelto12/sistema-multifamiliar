@@ -1,0 +1,53 @@
+/* src/styles/MorosidadList.css */
+.morosidad-container h1 {
+  color: var(--primary-color, #485f73);
+  margin-bottom: 20px;
+}
+
+.morosidad-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.morosidad-controls div {
+  display: flex;
+  flex-direction: column;
+}
+
+.morosidad-controls label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.morosidad-controls input {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100px;
+}
+
+.morosidad-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.morosidad-table th,
+.morosidad-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.morosidad-table th {
+  background-color: #485f73; /* primary */
+  color: white;
+}
+
+.retraso-cell {
+  font-weight: bold;
+  color: #dc3545; /* danger */
+}
